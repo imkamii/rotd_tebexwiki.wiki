@@ -2,9 +2,11 @@
 
 * [[Home]]
 * [[Getting-Started]]
+* [[Install]]
 
 **Core**
 * [[rotd_bridge]]
+* [[Admin-Panel]]
 
 **Resources**
 * [[rotd_zones]]
@@ -18,7 +20,12 @@
 * [[rotd_scavs]]
 * [[rotd_blips]]
 * [[vehicle_spawner]]
-* [[Small-Exports]]
+* [[rotd_events]]
+* [[rotd_mystery_merchant]]
+* [[rotd_kits]]
+* [[rotd_needs]]
+* [[rotd_lockers]]
+* [[rotd_bike]]
 
 **Reference**
 * [[Export-Index]]
